@@ -1,0 +1,1266 @@
+{
+ "spec_version": "0.1",
+ "mode": "deck_detailed",
+ "meta": {
+  "title": "Private Equity in German Audit Firms",
+  "subtitle": "Auditor independence, audit quality and the case for regulation",
+  "company_name": "University research report",
+  "audience": "University supervisor and examiners",
+  "purpose": "Argument and evidence base for an 8,000-word research report",
+  "date": "2026-12-28",
+  "language": "en-US",
+  "confidentiality": "Public sources only",
+  "theme": "navy"
+ },
+ "storyline": {
+  "governing_thought": "Germany should enforce and test safeguards on indirect private equity ownership of audit firms before turning to a ban",
+  "exec_summary": [
+   {
+    "id": "1",
+    "text": "Investors are drawn to audit firms by steady demand and a market of many small practices",
+    "supports": [
+     "1",
+     "2"
+    ],
+    "sub_points": [
+     {
+      "text": "Most German audit firms have fewer than five active auditors, which leaves room to combine them",
+      "slide_id": "1"
+     },
+     {
+      "text": "European deals rose from 43 in 2022 to 385 in 2025, of which 22 were in Germany",
+      "slide_id": "2"
+     }
+    ]
+   },
+   {
+    "id": "2",
+    "text": "German law bars direct ownership but leaves an indirect route open for audit firms",
+    "supports": [
+     "3",
+     "4"
+    ],
+    "sub_points": [
+     {
+      "text": "Funds can invest through an audit firm approved in another EU country",
+      "slide_id": "3"
+     },
+     {
+      "text": "Tax adviser firms lost this route in September 2026, while audit firms kept it",
+      "slide_id": "4"
+     }
+    ]
+   },
+   {
+    "id": "3",
+    "text": "The risks to independence are plausible, but their effect on audit quality is not yet proven",
+    "supports": [
+     "5",
+     "6"
+    ],
+    "sub_points": [
+     {
+      "text": "Return targets, conflicts of interest and lost autonomy are the three main channels",
+      "slide_id": "5"
+     },
+     {
+      "text": "Early studies are preliminary, and none was found for Germany",
+      "slide_id": "6"
+     }
+    ]
+   },
+   {
+    "id": "4",
+    "text": "Strict supervision is the more proportionate first step, with a ban as the fallback",
+    "supports": [
+     "7",
+     "8"
+    ],
+    "sub_points": [
+     {
+      "text": "A ban protects independence most clearly but faces doubts under EU law",
+      "slide_id": "7"
+     },
+     {
+      "text": "Four safeguards protect auditors' decisions and create the missing evidence",
+      "slide_id": "8"
+     }
+    ]
+   }
+  ],
+  "next_steps": [
+   {
+    "action": "Agree the research question and method with the supervisor",
+    "owner": "Author",
+    "timing": "Before drafting"
+   },
+   {
+    "action": "Read the statutes and the current version of each study in the original",
+    "owner": "Author",
+    "timing": "Before drafting"
+   },
+   {
+    "action": "Justify the option ratings with explicit criteria and sources",
+    "owner": "Author",
+    "timing": "Analysis chapter"
+   },
+   {
+    "action": "Disclose the audit internship and use no internal or client information",
+    "owner": "Author",
+    "timing": "Methodology chapter"
+   },
+   {
+    "action": "Search for new evidence on German deals and update the findings",
+    "owner": "Author",
+    "timing": "Before submission"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "1",
+   "title": "Why investors come",
+   "exec_item_id": "1",
+   "tracker_label": "Market"
+  },
+  {
+   "id": "2",
+   "title": "What the law allows",
+   "exec_item_id": "2",
+   "tracker_label": "Law"
+  },
+  {
+   "id": "3",
+   "title": "What is at risk",
+   "exec_item_id": "3",
+   "tracker_label": "Risk"
+  },
+  {
+   "id": "4",
+   "title": "What to do",
+   "exec_item_id": "4",
+   "tracker_label": "Policy"
+  }
+ ],
+ "decision_audit": {
+  "constraints": [
+   {
+    "item": "EU law harmonizes audit firm ownership rules",
+    "reflected": true,
+    "effect": "a national ban is legally doubtful, so it is the fallback",
+    "slide_ids": [
+     "7"
+    ]
+   },
+   {
+    "item": "No outcome evidence for Germany",
+    "reflected": true,
+    "effect": "the recommendation is provisional and builds in inspections",
+    "slide_ids": [
+     "6",
+     "8"
+    ]
+   },
+   {
+    "item": "The WPK is an interested party",
+    "reflected": true,
+    "effect": "flagged in the footnote on the options slide",
+    "slide_ids": [
+     "7"
+    ]
+   }
+  ],
+  "alternatives": [
+   {
+    "option": "Extend the tax adviser ban to audit firms now",
+    "verdict": "rejected",
+    "why": "strongest protection and closes the conversion loophole, but doubtful under EU law and ahead of the evidence",
+    "triage": "body",
+    "slide_ids": [
+     "7"
+    ]
+   }
+  ],
+  "failure_threshold": {
+   "driver": "whether auditors keep real control in practice",
+   "threshold": "if inspections after deals show worse findings than before, supervision has failed",
+   "range": "not sized: no outcome data exists for Germany",
+   "triage": "body",
+   "slide_ids": [
+    "8"
+   ]
+  },
+  "consistency": {
+   "headline": "Enforce and test safeguards before turning to a ban",
+   "holds": true,
+   "fix": "changed from introducing safeguards, because the WPK already applies thirteen requirements"
+  },
+  "cases": {
+   "base": "requirements are enforced and inspections show no decline",
+   "stress": "influence continues informally; inspections reveal it and the ban is reopened",
+   "holds_in_stress": true,
+   "slide_ids": [
+    "8"
+   ]
+  },
+  "gates": [
+   {
+    "metric": "compliance with the WPK requirements",
+    "threshold": "any breach",
+    "when": "at recognition and on each change of articles",
+    "response": "refuse or withdraw recognition",
+    "slide_ids": [
+     "8"
+    ]
+   },
+   {
+    "metric": "inspection findings before and after investment",
+    "threshold": "findings worsen",
+    "when": "after each deal",
+    "response": "reopen the case for a ban",
+    "slide_ids": [
+     "8"
+    ]
+   }
+  ]
+ },
+ "slides": [
+  {
+   "id": "c",
+   "role": "cover",
+   "status": "filled"
+  },
+  {
+   "id": "es",
+   "role": "exec_summary",
+   "status": "filled",
+   "archetype": "exec-summary",
+   "message_type": "navigation"
+  },
+  {
+   "id": "1",
+   "role": "content",
+   "section_id": "1",
+   "status": "filled",
+   "lead_message": {
+    "text": "Thousands of very small audit firms make Germany a natural market for buy-and-build investors",
+    "clauses": 1,
+    "highlights": [
+     "1 auditor",
+     "2–4 auditors"
+    ]
+   },
+   "message_type": "item",
+   "archetype": "bar-ranking",
+   "body": {
+    "kind": "chart",
+    "chart_type": "bar",
+    "categories": [
+     "1 auditor",
+     "2–4 auditors",
+     "5–10 auditors",
+     "11–50 auditors",
+     "Over 50 auditors"
+    ],
+    "series": [
+     {
+      "name": "Share of audit firms",
+      "points": [
+       {
+        "data_ref": "w1"
+       },
+       {
+        "data_ref": "w2"
+       },
+       {
+        "data_ref": "w5"
+       },
+       {
+        "data_ref": "w11"
+       },
+       {
+        "data_ref": "w50"
+       }
+      ]
+     }
+    ],
+    "sort": "none",
+    "highlight": [
+     "1 auditor",
+     "2–4 auditors"
+    ],
+    "value_format": "0.0%"
+   },
+   "unit_line": "**German audit firms by size**, % of firms, by number of active auditors, 31 Dec 2025",
+   "layout": {
+    "variant": "takeaway_sidebar",
+    "sidebar": {
+     "kind": "bullets",
+     "header": "Small size creates both sellers and a reason to combine",
+     "bullets": [
+      "**1 auditor and 2–4 auditors:** owners may need a successor and capital for technology, which an investor can offer",
+      "**Mid-sized firms:** few exist, so scale has to be bought or built",
+      "**Over 50 auditors:** the platforms to which smaller practices can be added",
+      "**Across all sizes:** recurring revenue and loyal clients make cash flows predictable"
+     ]
+    }
+   },
+   "footnotes": [
+    "Auditors: Wirtschaftsprüfer and vereidigte Buchprüfer. Not every recognized firm performs statutory audits",
+    "Investor motives: Accountancy Europe (2025, 2026)"
+   ]
+  },
+  {
+   "id": "2",
+   "role": "content",
+   "section_id": "1",
+   "status": "filled",
+   "lead_message": {
+    "text": "Investors have moved from isolated deals to serial buying in Europe, with Germany still at an early stage",
+    "clauses": 1,
+    "highlights": [
+     "2025"
+    ]
+   },
+   "message_type": "time-series",
+   "archetype": "column-time-series",
+   "body": {
+    "kind": "chart",
+    "chart_type": "column",
+    "categories": [
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "series": [
+     {
+      "name": "Transactions",
+      "points": [
+       {
+        "data_ref": "t22"
+       },
+       {
+        "data_ref": "t23"
+       },
+       {
+        "data_ref": "t24"
+       },
+       {
+        "data_ref": "t25"
+       }
+      ]
+     }
+    ],
+    "highlight": [
+     "2025"
+    ],
+    "value_format": "0"
+   },
+   "unit_line": "**Private equity transactions in European accountancy and audit firms**, number, 2022 to 2025",
+   "layout": {
+    "variant": "takeaway_sidebar",
+    "sidebar": {
+     "kind": "bullets",
+     "header": "Most 2025 deals were outside audit and outside Germany",
+     "bullets": [
+      "**2025:** a few large groups bought many small practices",
+      "**Germany:** Cinven's Grant Thornton deal stands out"
+     ],
+     "rows": [
+      {
+       "label": "Share of 2025 deals that involved audit firms",
+       "basis": "139 ÷ 385",
+       "point": {
+        "data_ref": "shA"
+       }
+      },
+      {
+       "label": "Germany's share of 2025 deals",
+       "basis": "22 ÷ 385",
+       "point": {
+        "data_ref": "shD"
+       },
+       "highlight": true
+      }
+     ]
+    }
+   },
+   "footnotes": [
+    "2023 is reported as “over 100” and 2024 as “approximately 200”. Based on publicly reported deals, including roll-overs"
+   ]
+  },
+  {
+   "id": "3",
+   "role": "content",
+   "section_id": "2",
+   "status": "filled",
+   "lead_message": {
+    "text": "Investors can reach German audit firms only indirectly, through audit firms approved elsewhere in the EU",
+    "clauses": 1
+   },
+   "message_type": "structure",
+   "archetype": "process-flow",
+   "body": {
+    "kind": "process",
+    "steps": [
+     {
+      "header": "A fund cannot buy in directly",
+      "detail": [
+       "Section 28(4) WPO limits who may own an audit firm",
+       "Pure financial investors are excluded",
+       "The rule was not relaxed when other professions opened up"
+      ],
+      "footer": "Barrier: German ownership rule"
+     },
+     {
+      "header": "It invests in an EU audit firm",
+      "detail": [
+       "The EU Audit Directive has no ban on outside capital",
+       "Auditors must hold most voting rights and most board seats",
+       "Luxembourg, for example, adds no capital rules"
+      ],
+      "footer": "Test: home-country law",
+      "emphasis": true
+     },
+     {
+      "header": "That firm buys the German one",
+      "detail": [
+       "EU audit firms may own German audit firms",
+       "The home-country principle applies to the owner",
+       "The German firm still needs WPK recognition"
+      ],
+      "footer": "Test: responsible management by auditors"
+     },
+     {
+      "header": "Independence is checked per client",
+      "detail": [
+       "Fund holdings can create conflicts",
+       "Owners must be known to run the checks",
+       "Quality control and inspections still apply"
+      ],
+      "footer": "Test: independence rules"
+     }
+    ]
+   },
+   "unit_line": "**Route from a private equity fund to a German audit client**, legal position in December 2026",
+   "footnotes": [
+    "WPO: Wirtschaftsprüferordnung (German Public Accountant Act). Legal position as described by the WPK (July 2026); check the statute before citing"
+   ]
+  },
+  {
+   "id": "4",
+   "role": "content",
+   "section_id": "2",
+   "status": "filled",
+   "lead_message": {
+    "text": "The same investor structure is now banned for tax advisers but only supervised for auditors",
+    "clauses": 1
+   },
+   "message_type": "structure",
+   "archetype": "comparison-table",
+   "body": {
+    "kind": "table",
+    "table_type": "comparison",
+    "columns": [
+     "Tax adviser firms (StBerG)",
+     "Audit firms (WPO)"
+    ],
+    "rows": [
+     {
+      "label": "Direct investor stake",
+      "cells": [
+       {
+        "text": "Prohibited"
+       },
+       {
+        "text": "Prohibited"
+       }
+      ],
+      "note": "No difference"
+     },
+     {
+      "label": "Indirect stake through an EU audit firm",
+      "cells": [
+       {
+        "text": "Excluded by the ninth amendment, in force mostly since 1 September 2026"
+       },
+       {
+        "text": "Possible if auditors keep responsible management"
+       }
+      ],
+      "note": "The core gap"
+     },
+     {
+      "label": "Regulatory approach",
+      "cells": [
+       {
+        "text": "General statutory ban"
+       },
+       {
+        "text": "Case-by-case control when the WPK recognizes a firm"
+       }
+      ],
+      "note": "Ban versus supervision"
+     },
+     {
+      "label": "Existing investments",
+      "cells": [
+       {
+        "text": "No grandfathering, so their status is uncertain"
+       },
+       {
+        "text": "Recognition can be withdrawn if requirements are not met"
+       }
+      ],
+      "note": "Risk on both sides"
+     },
+     {
+      "label": "Room for avoidance",
+      "cells": [
+       {
+        "text": "A firm can convert into an audit firm"
+       },
+       {
+        "text": "Audit firms may also give tax advice"
+       }
+      ],
+      "note": "Invites conversion"
+     }
+    ],
+    "verdict_header": "What it means"
+   },
+   "layout": {
+    "variant": "full"
+   },
+   "unit_line": "**Ownership rules for two related professions**, Germany, December 2026",
+   "callout": {
+    "target": "Indirect stake through an EU audit firm",
+    "header": "The core gap",
+    "detail": "The same structure is banned for one profession and supervised for the other"
+   },
+   "footnotes": [
+    "StBerG: Steuerberatungsgesetz. Sources: CMS legal update (3 July 2026), WPK (24 July 2026), wp.net (30 June 2026)"
+   ]
+  },
+  {
+   "id": "5",
+   "role": "content",
+   "section_id": "3",
+   "status": "filled",
+   "lead_message": {
+    "text": "Private equity can strain auditor independence through three channels: returns, conflicts and control",
+    "clauses": 1,
+    "count_word": 3
+   },
+   "message_type": "structure",
+   "archetype": "framework-pillars",
+   "body": {
+    "kind": "framework",
+    "shape": "pillars",
+    "roof": "Pressure on independence and audit quality",
+    "foundation": "Formal voting control by auditors does not by itself close any of these channels",
+    "items": [
+     {
+      "header": "Return targets can crowd out quality",
+      "point": {
+       "data_ref": "hz"
+      },
+      "point_caption": "years, typical holding period",
+      "detail": [
+       "Cost cutting or fast growth can strain audit teams",
+       "Spending that pays off after the exit may be put off",
+       "Debt can add pressure on costs"
+      ]
+     },
+     {
+      "header": "Fund holdings can create conflicts",
+      "detail": [
+       "The audit firm may audit a company its investor owns",
+       "Portfolios change often, so conflicts are hard to track",
+       "Client data could reach people outside the audit",
+       "Doubts about independence can hurt trust even if rules are met"
+      ]
+     },
+     {
+      "header": "Auditors can lose real control",
+      "detail": [
+       "Staff, systems and pay may sit in a non-audit company",
+       "Investors may shape budgets and leadership",
+       "The investor mainly chooses the exit and the next owner",
+       "Side agreements can grant hidden rights"
+      ]
+     }
+    ]
+   },
+   "layout": {
+    "variant": "full"
+   },
+   "footnotes": [
+    "These are risks named by regulators and the profession, not measured effects. Sources: Accountancy Europe (2025), IFIAR (2026)"
+   ]
+  },
+  {
+   "id": "6",
+   "role": "content",
+   "section_id": "3",
+   "status": "filled",
+   "lead_message": {
+    "text": "Neither harm nor benefit to audit quality is proven yet, because most deals are too recent to judge",
+    "clauses": 1
+   },
+   "message_type": "argument",
+   "archetype": "comparison-table",
+   "body": {
+    "kind": "table",
+    "table_type": "comparison",
+    "columns": [
+     "Evidence base",
+     "What it says on audit quality",
+     "Main limit"
+    ],
+    "rows": [
+     {
+      "label": "Doan, Utke, Zhou and Zou (working paper, July 2025)",
+      "cells": [
+       {
+        "text": "US accounting firms with private equity investment and their public clients"
+       },
+       {
+        "text": "“Weak but preliminary evidence of improved audit quality”"
+       },
+       {
+        "text": "US only, short period, not yet final"
+       }
+      ],
+      "note": "Leans positive"
+     },
+     {
+      "label": "IFIAR, audit regulators (2026)",
+      "cells": [
+       {
+        "text": "Interviews and policy review across countries"
+       },
+       {
+        "text": "Risks from profit focus, turnover and lost autonomy, but harm is “not inevitable”"
+       },
+       {
+        "text": "Opinions, not measured outcomes"
+       }
+      ],
+      "note": "Mixed"
+     },
+     {
+      "label": "IOSCO, securities regulators (Dec 2026)",
+      "cells": [
+       {
+        "text": "Policy statement"
+       },
+       {
+        "text": "“Limited evidence regarding the longer-term implications”"
+       },
+       {
+        "text": "No own data"
+       }
+      ],
+      "note": "Open"
+     },
+     {
+      "label": "Germany",
+      "cells": [
+       {
+        "text": "No outcome study found in this search"
+       },
+       {
+        "text": "Unknown"
+       },
+       {
+        "text": "Deals are recent; Grant Thornton's closed in 2026"
+       }
+      ],
+      "note": "Research gap"
+     }
+    ],
+    "verdict_header": "Direction"
+   },
+   "layout": {
+    "variant": "full"
+   },
+   "unit_line": "**Evidence on investor ownership and audit quality**, sources reviewed December 2026",
+   "footnotes": [
+    "A later abstract of the Doan et al. paper reportedly finds no difference in audit quality; it could not be opened, so check the current SSRN version"
+   ]
+  },
+  {
+   "id": "7",
+   "role": "content",
+   "section_id": "4",
+   "status": "filled",
+   "lead_message": {
+    "text": "Strict supervision looks more proportionate than a ban, which closes the gap but faces doubts under EU law",
+    "clauses": 1,
+    "highlights": [
+     "WPK requirements plus disclosure and targeted inspections"
+    ]
+   },
+   "message_type": "structure",
+   "archetype": "harvey-ball-table",
+   "body": {
+    "kind": "table",
+    "table_type": "harvey",
+    "columns": [
+     "Protects independence",
+     "Fits EU law",
+     "Keeps access to capital",
+     "Creates evidence",
+     "Verdict"
+    ],
+    "rows": [
+     {
+      "label": "EU minimum rules only",
+      "cells": [
+       {
+        "rating": 1
+       },
+       {
+        "rating": 4
+       },
+       {
+        "rating": 4
+       },
+       {
+        "rating": 0
+       },
+       {
+        "text": "Voting control alone misses informal influence",
+        "status": "fail",
+        "status_label": "Too weak"
+       }
+      ]
+     },
+     {
+      "label": "WPK requirements as they stand",
+      "cells": [
+       {
+        "rating": 3
+       },
+       {
+        "rating": 3
+       },
+       {
+        "rating": 3
+       },
+       {
+        "rating": 1
+       },
+       {
+        "text": "Strong on paper, not yet tested in practice",
+        "status": "watch",
+        "status_label": "Unproven"
+       }
+      ]
+     },
+     {
+      "label": "WPK requirements plus disclosure and targeted inspections",
+      "highlight": true,
+      "cells": [
+       {
+        "rating": 3
+       },
+       {
+        "rating": 3
+       },
+       {
+        "rating": 3
+       },
+       {
+        "rating": 4
+       },
+       {
+        "text": "Adds the outcome data missing today",
+        "status": "pass",
+        "status_label": "Preferred"
+       }
+      ]
+     },
+     {
+      "label": "Ban on indirect stakes, as for tax advisers",
+      "cells": [
+       {
+        "rating": 4
+       },
+       {
+        "rating": 1
+       },
+       {
+        "rating": 1
+       },
+       {
+        "rating": 0
+       },
+       {
+        "text": "Clearest rule, but audit ownership is harmonized in the EU",
+        "status": "watch",
+        "status_label": "Fallback"
+       }
+      ]
+     }
+    ],
+    "legend": "Author's assessment; fuller circle = better on the criterion"
+   },
+   "layout": {
+    "variant": "full"
+   },
+   "unit_line": "**Policy options for indirect investor ownership**, author's qualitative assessment",
+   "footnotes": [
+    "In 2024 the EU Court of Justice allowed limits on investors in law firms (C-295/23), noting that rules for lawyers are not harmonized",
+    "The WPK calls a ban hard to justify; as the supervising chamber it is not a neutral source"
+   ]
+  },
+  {
+   "id": "8",
+   "role": "content",
+   "section_id": "4",
+   "status": "filled",
+   "lead_message": {
+    "text": "Four safeguards would keep audit decisions with auditors and show whether a ban is needed",
+    "clauses": 1,
+    "count_word": 4
+   },
+   "message_type": "argument",
+   "archetype": "framework-pillars",
+   "body": {
+    "kind": "framework",
+    "shape": "pillars",
+    "items": [
+     {
+      "header": "Enforce auditors' final say",
+      "detail": [
+       "Apply the WPK's 13 requirements",
+       "No investor vetoes or side agreements",
+       "Only auditors appoint or dismiss management"
+      ],
+      "footer": "Gate: a breach costs recognition"
+     },
+     {
+      "header": "Publish the ownership chain",
+      "detail": [
+       "Name the fund and holdings between",
+       "Disclose beyond the WPK, to the public",
+       "Inform audit committees of clients"
+      ],
+      "footer": "Gate: no disclosure, no recognition"
+     },
+     {
+      "header": "Check conflicts continuously",
+      "detail": [
+       "Give auditors a live list of fund holdings",
+       "Screen each engagement and fund deal",
+       "Block client data from investors"
+      ],
+      "footer": "Gate: decline if conflict remains"
+     },
+     {
+      "header": "Inspect after each deal",
+      "detail": [
+       "Compare findings before and after",
+       "Track staffing, fees and turnover",
+       "Report on investor-backed firms"
+      ],
+      "footer": "Gate: reopen the ban if findings worsen"
+     }
+    ]
+   },
+   "layout": {
+    "variant": "full"
+   },
+   "footnotes": [
+    "The first safeguard is WPK practice since 2026; the others are the author's proposals, based on IOSCO (2026) and IFIAR (2026)"
+   ]
+  },
+  {
+   "id": "end",
+   "role": "end_page",
+   "status": "filled"
+  }
+ ],
+ "data_points": [
+  {
+   "id": "w1",
+   "slide_id": "1",
+   "label": "Audit firms with 1 active auditor",
+   "value": 0.423,
+   "unit": "%",
+   "source_id": "wpkm",
+   "excerpt": "Anteil von 42,3 % (2024: 41,5 %; 2023: 41,0 %) der WPG mit nur einem tätigen WP/vBP [= 42.3%]",
+   "locator": "p. 4",
+   "period": "31 Dec 2025",
+   "geography": "Germany",
+   "definition": "Recognized audit firms (WPG) by number of active WP/vBP; not all perform statutory audits",
+   "verified": {
+    "result": "match",
+    "at": "2026-12-28",
+    "by": "verifier",
+    "note": "Verbatim text found on the source page; text in square brackets is an editorial reading of the figure"
+   }
+  },
+  {
+   "id": "w2",
+   "slide_id": "1",
+   "label": "Audit firms with 2–4 active auditors",
+   "value": 0.451,
+   "unit": "%",
+   "source_id": "wpkm",
+   "excerpt": "2 bis 4\n1.380\n45,1 [= 45.1%]",
+   "locator": "Table 2, p. 3",
+   "period": "31 Dec 2025",
+   "geography": "Germany",
+   "definition": "Recognized audit firms (WPG) by number of active WP/vBP; not all perform statutory audits",
+   "verified": {
+    "result": "match",
+    "at": "2026-12-28",
+    "by": "verifier",
+    "note": "Verbatim text found on the source page; text in square brackets is an editorial reading of the figure"
+   }
+  },
+  {
+   "id": "w5",
+   "slide_id": "1",
+   "label": "Audit firms with 5–10 active auditors",
+   "value": 0.093,
+   "unit": "%",
+   "source_id": "wpkm",
+   "excerpt": "5 bis 10\n281\n9,3 [= 9.3%]",
+   "locator": "Table 2, p. 3",
+   "period": "31 Dec 2025",
+   "geography": "Germany",
+   "definition": "Recognized audit firms (WPG) by number of active WP/vBP; not all perform statutory audits",
+   "verified": {
+    "result": "match",
+    "at": "2026-12-28",
+    "by": "verifier",
+    "note": "Verbatim text found on the source page; text in square brackets is an editorial reading of the figure"
+   }
+  },
+  {
+   "id": "w11",
+   "slide_id": "1",
+   "label": "Audit firms with 11–50 active auditors",
+   "value": 0.028,
+   "unit": "%",
+   "source_id": "wpkm",
+   "excerpt": "tätigen WP/vBP ist der Anteil in Höhe von 2,8 % [= 2.8%]",
+   "locator": "p. 4",
+   "period": "31 Dec 2025",
+   "geography": "Germany",
+   "definition": "Recognized audit firms (WPG) by number of active WP/vBP; not all perform statutory audits",
+   "verified": {
+    "result": "match",
+    "at": "2026-12-28",
+    "by": "verifier",
+    "note": "Verbatim text found on the source page; text in square brackets is an editorial reading of the figure"
+   }
+  },
+  {
+   "id": "w50",
+   "slide_id": "1",
+   "label": "Audit firms with more than 50 active auditors",
+   "value": 0.005,
+   "unit": "%",
+   "source_id": "wpkm",
+   "excerpt": "mehr als 50 tätigen WP/vBP entspricht konstant 0,5 % [= 0.5%]",
+   "locator": "p. 4",
+   "period": "31 Dec 2025",
+   "geography": "Germany",
+   "definition": "Recognized audit firms (WPG) by number of active WP/vBP; not all perform statutory audits",
+   "verified": {
+    "result": "match",
+    "at": "2026-12-28",
+    "by": "verifier",
+    "note": "Verbatim text found on the source page; text in square brackets is an editorial reading of the figure"
+   }
+  },
+  {
+   "id": "t22",
+   "slide_id": "2",
+   "label": "PE transactions in European accountancy, 2022",
+   "value": 43,
+   "unit": "transactions",
+   "source_id": "ae",
+   "excerpt": "In 2022, 43 transactions involving accountancy and audit firms were identified",
+   "locator": "p. 2 of report",
+   "period": "2022",
+   "geography": "Europe incl. UK",
+   "verified": {
+    "result": "match",
+    "at": "2026-12-28",
+    "by": "verifier",
+    "note": "Verbatim text found on the source page; text in square brackets is an editorial reading of the figure"
+   }
+  },
+  {
+   "id": "t23",
+   "slide_id": "2",
+   "label": "PE transactions, 2023 (reported as over 100)",
+   "value": 100,
+   "unit": "transactions",
+   "source_id": "ae",
+   "excerpt": "to over 100 in 2023 and approximately 200 in 2024",
+   "locator": "p. 1 of report",
+   "period": "2023",
+   "geography": "Europe incl. UK",
+   "verified": {
+    "result": "match",
+    "at": "2026-12-28",
+    "by": "verifier",
+    "note": "Verbatim text found on the source page; text in square brackets is an editorial reading of the figure"
+   }
+  },
+  {
+   "id": "t24",
+   "slide_id": "2",
+   "label": "PE transactions, 2024 (reported as approximately 200)",
+   "value": 200,
+   "unit": "transactions",
+   "source_id": "ae",
+   "excerpt": "to over 100 in 2023 and approximately 200 in 2024",
+   "locator": "p. 1 of report",
+   "period": "2024",
+   "geography": "Europe incl. UK",
+   "verified": {
+    "result": "match",
+    "at": "2026-12-28",
+    "by": "verifier",
+    "note": "Verbatim text found on the source page; text in square brackets is an editorial reading of the figure"
+   }
+  },
+  {
+   "id": "t25",
+   "slide_id": "2",
+   "label": "PE transactions, 2025",
+   "value": 385,
+   "unit": "transactions",
+   "source_id": "ae",
+   "excerpt": "In 2025, 385 transactions (direct investments and roll overs) involving accountancy and audit firms were",
+   "locator": "p. 2 of report",
+   "period": "2025",
+   "geography": "Europe incl. UK",
+   "verified": {
+    "result": "match",
+    "at": "2026-12-28",
+    "by": "verifier",
+    "note": "Verbatim text found on the source page; text in square brackets is an editorial reading of the figure"
+   }
+  },
+  {
+   "id": "a25",
+   "slide_id": "2",
+   "label": "PE transactions involving audit firms, 2025",
+   "value": 139,
+   "unit": "transactions",
+   "source_id": "ae",
+   "excerpt": "Of the 385 transactions identified, 139 involved audit firms",
+   "locator": "p. 2 of report",
+   "period": "2025",
+   "geography": "Europe incl. UK",
+   "verified": {
+    "result": "match",
+    "at": "2026-12-28",
+    "by": "verifier",
+    "note": "Verbatim text found on the source page; text in square brackets is an editorial reading of the figure"
+   }
+  },
+  {
+   "id": "de25",
+   "slide_id": "2",
+   "label": "PE transactions in Germany, 2025",
+   "value": 22,
+   "unit": "transactions",
+   "source_id": "ae",
+   "excerpt": "Germany\n22\n4",
+   "locator": "Country table, p. 3 of report",
+   "period": "2025",
+   "geography": "Germany",
+   "verified": {
+    "result": "match",
+    "at": "2026-12-28",
+    "by": "verifier",
+    "note": "Verbatim text found on the source page; text in square brackets is an editorial reading of the figure"
+   }
+  },
+  {
+   "id": "shA",
+   "slide_id": "2",
+   "label": "Share of 2025 transactions involving audit firms",
+   "value": 0.36103896103896105,
+   "unit": "%",
+   "source_id": "calc",
+   "derived_from": [
+    "a25",
+    "t25"
+   ],
+   "formula": "139 ÷ 385",
+   "calc": "a25 / t25",
+   "period": "2025",
+   "decimals": 0
+  },
+  {
+   "id": "shD",
+   "slide_id": "2",
+   "label": "Germany's share of 2025 transactions",
+   "value": 0.05714285714285714,
+   "unit": "%",
+   "source_id": "calc",
+   "derived_from": [
+    "de25",
+    "t25"
+   ],
+   "formula": "22 ÷ 385",
+   "calc": "de25 / t25",
+   "period": "2025",
+   "decimals": 0
+  },
+  {
+   "id": "hz",
+   "slide_id": "5",
+   "label": "Typical PE holding period",
+   "value": 3,
+   "unit": "years",
+   "source_id": "aet",
+   "excerpt": "often aiming to maximise returns within three to seven years [= 3 to 7 years]",
+   "locator": "p. 10",
+   "value_high": 7,
+   "verified": {
+    "result": "match",
+    "at": "2026-12-28",
+    "by": "verifier",
+    "note": "Verbatim text found on the source page; text in square brackets is an editorial reading of the figure"
+   }
+  },
+  {
+   "id": "r13",
+   "slide_id": "8",
+   "label": "WPK requirements for articles of association",
+   "value": 13,
+   "unit": "requirements",
+   "source_id": "wpk13",
+   "excerpt": "dreizehn Anforderungen an den Gesellschaftsvertrag einer Wirtschaftsprüfungsgesellschaft formuliert [= 13]",
+   "locator": "Section on verantwortliche Führung",
+   "period": "July 2026",
+   "geography": "Germany",
+   "verified": {
+    "result": "match",
+    "at": "2026-12-28",
+    "by": "verifier",
+    "note": "Verbatim text found on the source page; text in square brackets is an editorial reading of the figure"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "wpkm",
+   "kind": "web",
+   "name": "Marktstrukturanalyse 2025",
+   "publisher": "Wirtschaftsprüferkammer (WPK)",
+   "url": "https://www.wpk.de/fileadmin/documents/Oeffentlichkeit/Berichte/WPK_Marktstrukturanalyse_2025.pdf",
+   "accessed": "2026-12-28",
+   "published": "2026",
+   "tier": "T1"
+  },
+  {
+   "id": "ae",
+   "kind": "web",
+   "name": "Private Equity in European Accountancy and Audit Firms: update January 2025 to April 2026",
+   "publisher": "Accountancy Europe",
+   "url": "https://accountancyeurope.eu/wp-content/uploads/2026/05/260629-Private-equity-investment-in-accountancy-and-audit-sector-in-EU-from-January-2025-to-April-2026.pdf",
+   "accessed": "2026-12-28",
+   "published": "2026-07",
+   "tier": "T2"
+  },
+  {
+   "id": "aet",
+   "kind": "web",
+   "name": "Beyond private equity: third-party ownership in the accountancy and audit sector",
+   "publisher": "Accountancy Europe",
+   "url": "https://accountancyeurope.eu/wp-content/uploads/2025/11/251127-Third-party-ownership-in-accountancy-and-audit-sector.pdf?v1",
+   "accessed": "2026-12-28",
+   "published": "2025-11",
+   "tier": "T2"
+  },
+  {
+   "id": "wpk13",
+   "kind": "web",
+   "name": "Mittelbarer Fremdbesitz an Wirtschaftsprüfungsgesellschaften",
+   "publisher": "Wirtschaftsprüferkammer (WPK)",
+   "url": "https://www.wpk.de/neu/mittelbarer-fremdbesitz-an-wirtschaftspruefungsgesellschaften-abschlussprueferrichtlinie-und-wirtschaftsprueferordnung-weisen-den-weg/",
+   "accessed": "2026-12-28",
+   "published": "2026-07-24",
+   "tier": "T1"
+  },
+  {
+   "id": "calc",
+   "kind": "derived",
+   "name": "Author's calculation from Accountancy Europe data"
+  },
+  {
+   "id": "cms",
+   "kind": "web",
+   "name": "Private Equity in der Steuerberatung: Chancen trotz Fremdbesitzverbot",
+   "publisher": "CMS Deutschland",
+   "url": "https://cms.law/de/deu/legal-updates/private-equity-in-der-steuerberatung-chancen-trotz-fremdbesitzverbot",
+   "accessed": "2026-12-28",
+   "published": "2026-07-03",
+   "tier": "T2"
+  },
+  {
+   "id": "wpnet",
+   "kind": "web",
+   "name": "Fremdbesitzverbot bei StBGs, nicht aber bei WPGs. Warum?",
+   "publisher": "wp.net",
+   "url": "https://www.wp-net.com/stbg-fremdbesitzverbot-muss-auch-fuer-wpgs-gelten/",
+   "accessed": "2026-12-28",
+   "published": "2026-06-30",
+   "tier": "T2"
+  },
+  {
+   "id": "ifiar",
+   "kind": "web",
+   "name": "Opportunities and Risks Associated with Alternative Forms of Investment in the Audit Sector",
+   "publisher": "IFIAR",
+   "url": "https://www.fsa.go.jp/ifiar/2026AFITFReport.pdf",
+   "accessed": "2026-12-28",
+   "published": "2026",
+   "tier": "T1"
+  },
+  {
+   "id": "iosco",
+   "kind": "web",
+   "name": "Statement on Private Equity Investment in Audit Firms",
+   "publisher": "IOSCO",
+   "url": "https://www.iosco.org/library/pubdocs/pdf/IOSCOPD835.pdf",
+   "accessed": "2026-12-28",
+   "published": "2026-12-14",
+   "tier": "T1"
+  },
+  {
+   "id": "doan",
+   "kind": "web",
+   "name": "The Consequences of Private Equity Investment in Accounting Firms (working paper)",
+   "publisher": "Doan, Utke, Zhou and Zou, University of Connecticut",
+   "url": "https://casauditing.org/papers/The%20Consequences%20of%20Private%20Equity%20Investment%20in%20Accounting%20Firms.pdf",
+   "accessed": "2026-12-28",
+   "published": "2025-07",
+   "tier": "T2"
+  },
+  {
+   "id": "cinven",
+   "kind": "web",
+   "name": "Grant Thornton Germany and Cinven enter into strategic partnership",
+   "publisher": "Cinven",
+   "url": "https://www.cinven.com/news-insights/grant-thornton-germany-and-cinven-enter-into-strategic-partnership/",
+   "accessed": "2026-12-28",
+   "published": "2025-10-13",
+   "tier": "T1"
+  }
+ ]
+}

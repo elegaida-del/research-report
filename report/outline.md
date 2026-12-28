@@ -52,15 +52,20 @@ Weights: part A counts 75% and is split 20/10/20/25/25; part B counts 25%. Both 
 **2.1 Key concepts (350)**
 
 - Compare at least two definitions each of private equity, auditor independence and audit quality. Choose one and say why.
-- Start with DeAngelo (1981) for audit quality; add newer definitions. [Read before citing]
+- Audit quality: DeAngelo (1981) looks at the auditor (finding and reporting a breach); DeFond and Zhang (2014) look at the result (greater assurance of high financial reporting quality). Knechel et al. (2013) review the indicators.
+- Private equity: Kaplan and Strömberg (2009). Compare with the description in Dutch Authority for the Financial Markets (AFM, 2025, p. 4).
+- Independence: Tepalagul and Lin (2015) name four threats: client importance, non-audit services, tenure and client affiliation. Which of them could an investor make worse? Take the formal definition from the IESBA Code. [To look up]
 
 **2.2 Ownership and incentives (300)**
 
-- Agency theory: how do incentives differ between a partnership and an outside owner with a limited holding period? Jensen and Meckling (1976). [Read before citing]
+- Agency theory: how do incentives differ between a partnership and an outside owner with a limited holding period? Jensen and Meckling (1976); Eisenhardt (1989) reviews the theory.
+- Partnership against corporation: Greenwood and Empson (2003) argue that partnerships keep agency costs low, but name limits. This is the closest theory to your topic.
 
 **2.3 Competition and resources (300)**
 
-- Five Forces for the market and the resource-based view for the client; name the weaknesses of both. Porter (1980), Barney (1991). [Read before citing]
+- Five Forces for the market and the resource-based view for the client; name the weaknesses of both.
+- Five Forces: Porter (2008); Grundy (2006) shows its limits in practice.
+- Resource-based view: Barney (1991); criticism in Priem and Butler (2001) and Kraaijenbrink et al. (2010).
 
 **2.4 Conceptual model (150)**
 
@@ -73,6 +78,7 @@ Weights: part A counts 75% and is split 20/10/20/25/25; part B counts 25%. Both 
 
 - Desk research: qualitative document analysis, a descriptive analysis of published revenue data and one case (Grant Thornton Germany).
 - Weigh it against interviews, a client survey and a statistical study. Give the true reason for not interviewing (time) and say what is lost: the client's own view.
+- Method source: Bowen (2009) describes advantages and limits of document analysis.
 
 **3.2 Data collection (350)**
 
@@ -108,8 +114,11 @@ Weights: part A counts 75% and is split 20/10/20/25/25; part B counts 25%. Both 
 **4.3 Resources, independence and audit quality (450)**
 
 - Answers sub-question 2.
-- US working paper: faster growth in non-audit revenue but not in audit revenue; "weak but preliminary evidence of improved audit quality" (Doan et al., 2025, abstract). A later version may differ.
+- US working paper: faster growth in non-audit revenue but not in audit revenue; "weak but preliminary evidence of improved audit quality" (Doan et al., 2025, abstract). The SSRN version reportedly finds no difference, so check which one is current.
+- Second US study: after investment, non-audit revenue, employment and acquisitions grow, and audit fees for benefit plans rise (Abramova & Barrios, 2025, abstract).
+- Dutch regulator: mixed changes at firms with private equity; the AFM (2025) sees more risks than opportunities. Self-reported data on 3,100 audits, no proof of cause, only firms that do not audit public-interest entities.
 - IFIAR (2026) lists both opportunities (technology, talent) and risks (efficiency targets, independence). Compare with IOSCO (2026).
+- Table: Dutch audit firms before and after private equity
 
 ### 5 Implications for the Client (1,600 words, A4)
 
@@ -118,6 +127,7 @@ Weights: part A counts 75% and is split 20/10/20/25/25; part B counts 25%. Both 
 - Announced plans: growth capital, digitalization and AI, targeted acquisitions and team hires (Cinven, 2025).
 - Staff: more than 80 additional partners were to receive shares, about 170 in total, with programs for other employees planned (Grant Thornton, 2025). What does this mean for the client's retention?
 - These are plans stated by the companies, not results. Separate the two.
+- Counterview: interviews with US practitioners suggest that private equity may weaken the apprenticeship model and change career paths (Almer et al., 2026, abstract). An opportunity for the client in recruiting?
 - Cinven names Deloitte as financial adviser to both sides of the deal. Disclose this and agree the wording with your company supervisor.
 
 **5.2 Audit revenue compared (350)**
@@ -184,29 +194,53 @@ Weights: part A counts 75% and is split 20/10/20/25/25; part B counts 25%. Both 
 
 Own growth calculation from WPK (2026a), Table 11. *Prior year only partly comparable because of a reorganization.
 
-## Sources opened
+## Sources on private equity and the market
 
+- Abramova, I., & Barrios, J. M. (2025). Financializing the professions: The rise of private equity in accounting (NBER Working Paper No. 34575). National Bureau of Economic Research. https://doi.org/10.3386/w34575
 - Accountancy Europe. (2026). Private equity in European accountancy and audit firms: An update on market activity, January 2025 – April 2026. https://accountancyeurope.eu/wp-content/uploads/2026/05/260629-Private-equity-investment-in-accountancy-and-audit-sector-in-EU-from-January-2025-to-April-2026.pdf
+- Almer, E. D., Burke, L. S., Dickins, D., & Higgs, J. L. (2026). The impact of private equity investments in accounting firms on accounting careers. Issues in Accounting Education. Advance online publication. https://doi.org/10.2308/issues-2025-043
 - Cinven. (2025, October 13). Grant Thornton Germany and Cinven enter into strategic partnership [Press release]. https://www.cinven.com/news-insights/grant-thornton-germany-and-cinven-enter-into-strategic-partnership/
 - CMS. (2026, July 3). Private Equity in der Steuerberatung: Chancen trotz Fremdbesitzverbot. https://cms.law/de/deu/legal-updates/private-equity-in-der-steuerberatung-chancen-trotz-fremdbesitzverbot
+- Csere, P., Jenkins, J. G., Mathis, M., & Negangard, E. M. (2026). Understanding private equity's expanding footprint in public accounting firms: A descriptive account and research agenda. Accounting Horizons. Advance online publication. https://doi.org/10.2308/horizons-2025-146
 - Doan, T., Utke, S., Zhou, Y., & Zou, Y. (2025). The consequences of private equity investment in accounting firms [Working paper]. University of Connecticut. https://casauditing.org/papers/The%20Consequences%20of%20Private%20Equity%20Investment%20in%20Accounting%20Firms.pdf
+- Dutch Authority for the Financial Markets. (2025). Private equity in the auditing industry: Public interest under pressure. https://www.afm.nl/~/profmedia/files/rapporten/2025/deepdive-privatequity-eng.pdf
 - Grant Thornton. (2025, November 27). Grant Thornton in Deutschland weitet Beteiligungsoptionen für Mitarbeitende aus [Press release]. https://www.grantthornton.de/presse/grant-thornton-in-deutschland-weitet-beteiligungsoptionen-fuer-mitarbeitende-aus/
 - Grant Thornton. (2026a, March 11). Grant Thornton increases annual revenue to EUR 264 million in financial year 2024/25 [Press release]. https://www.grantthornton.de/en/presse/grant-thornton-increases-annual-revenue-to-eur-264-million-in-financial-year-202425/
 - Grant Thornton. (2026b, November 3). Geplante Veränderungen im Führungsteam von Grant Thornton in Deutschland [Press release]. https://www.grantthornton.de/presse/geplante-veraenderungen-im-fuehrungsteam-von-grant-thornton-in-deutschland/
 - International Forum of Independent Audit Regulators. (2026). Opportunities and risks associated with alternative forms of investment in the audit sector. https://www.fsa.go.jp/ifiar/2026AFITFReport.pdf
 - International Organization of Securities Commissions. (2026, December 14). Statement on private equity investment in audit firms. https://www.iosco.org/library/pubdocs/pdf/IOSCOPD835.pdf
+- Keyser, J. D., & Smith, J. L. (2026). Private equity and public accounting: New development or variation on a theme? Accounting Horizons. Advance online publication. https://doi.org/10.2308/horizons-2025-043
 - Reifenberger, S. (2026, November 17). Deloitte wächst schneller als PwC. Börsen-Zeitung. https://www.boersen-zeitung.de/unternehmen-branchen/deloitte-waechst-schneller-als-pwc
 - Wirtschaftsprüferkammer. (2026a). Marktstrukturanalyse 2025. https://www.wpk.de/fileadmin/documents/Oeffentlichkeit/Berichte/WPK_Marktstrukturanalyse_2025.pdf
 - Wirtschaftsprüferkammer. (2026b, July 24). Mittelbarer Fremdbesitz an Wirtschaftsprüfungsgesellschaften. https://www.wpk.de/neu/mittelbarer-fremdbesitz-an-wirtschaftspruefungsgesellschaften-abschlussprueferrichtlinie-und-wirtschaftsprueferordnung-weisen-den-weg/
 - Wirtschaftsprüferkammer. (2026c, October 21). Marktanalyse 2026. https://www.wpk.de/neu/marktanalyse-2026/
 
+## Theory and method sources
+
+See `theory-sources.md` for use and reading status.
+
+- Barney, J. (1991). Firm resources and sustained competitive advantage. Journal of Management, 17(1), 99–120. https://doi.org/10.1177/014920639101700108
+- Bowen, G. A. (2009). Document analysis as a qualitative research method. Qualitative Research Journal, 9(2), 27–40. https://doi.org/10.3316/QRJ0902027
+- DeAngelo, L. E. (1981). Auditor size and audit quality. Journal of Accounting and Economics, 3(3), 183–199. https://doi.org/10.1016/0165-4101(81)90002-1
+- DeFond, M., & Zhang, J. (2014). A review of archival auditing research. Journal of Accounting and Economics, 58(2–3), 275–326. https://doi.org/10.1016/j.jacceco.2014.09.002
+- Eisenhardt, K. M. (1989). Agency theory: An assessment and review. Academy of Management Review, 14(1), 57–74. https://doi.org/10.5465/amr.1989.4279003
+- Greenwood, R., & Empson, L. (2003). The professional partnership: Relic or exemplary form of governance? Organization Studies, 24(6), 909–933. https://doi.org/10.1177/0170840603024006005
+- Grundy, T. (2006). Rethinking and reinventing Michael Porter's five forces model. Strategic Change, 15(5), 213–229. https://doi.org/10.1002/jsc.764
+- Jensen, M. C., & Meckling, W. H. (1976). Theory of the firm: Managerial behavior, agency costs and ownership structure. Journal of Financial Economics, 3(4), 305–360. https://doi.org/10.1016/0304-405X(76)90026-X
+- Kaplan, S. N., & Strömberg, P. (2009). Leveraged buyouts and private equity. Journal of Economic Perspectives, 23(1), 121–146. https://doi.org/10.1257/jep.23.1.121
+- Knechel, W. R., Krishnan, G. V., Pevzner, M., Shefchik, L. B., & Velury, U. K. (2013). Audit quality: Insights from the academic literature. Auditing: A Journal of Practice & Theory, 32(Supplement 1), 385–421. https://doi.org/10.2308/ajpt-50350
+- Kraaijenbrink, J., Spender, J.-C., & Groen, A. J. (2010). The resource-based view: A review and assessment of its critiques. Journal of Management, 36(1), 349–372. https://doi.org/10.1177/0149206309350775
+- Porter, M. E. (2008). The five competitive forces that shape strategy. Harvard Business Review, 86(1), 78–93.
+- Priem, R. L., & Butler, J. E. (2001). Is the resource-based "view" a useful perspective for strategic management research? Academy of Management Review, 26(1), 22–40. https://doi.org/10.5465/amr.2001.4011928
+- Tepalagul, N., & Lin, L. (2015). Auditor independence and audit quality: A literature review. Journal of Accounting, Auditing & Finance, 30(1), 101–121. https://doi.org/10.1177/0148558X14544505
+
 ## Before you cite
 
 - Entries follow APA 7 as an assumption; confirm the style your programme requires and set report titles in italics.
 - Law, to read in the original: WPO Section 28(4); StBerG Section 55a; Directive 2006/43/EC, Article 3(4).
-- Theory, suggested from general knowledge and not opened: DeAngelo (1981); Jensen and Meckling (1976); Porter (1980); Barney (1991).
+- Theory and US studies: checked only through abstracts or database records. Read the full text through the Fontys library before citing; see theory-sources.md.
 - The WPK news item only summarizes the APAS market analysis. Open and cite the APAS report itself.
-- Aim for more academic sources: chapter 2 is graded on their diversity.
+- Delete every entry that you do not cite in the text.
 
 ## Link to learning outcomes (bachelor level)
 
@@ -218,6 +252,6 @@ Own growth calculation from WPK (2026a), Table 11. *Prior year only partly compa
 
 | Tool | Where | Purpose |
 |---|---|---|
-| Claude (Anthropic) | Whole report | Source search and summaries; outline; draft research question, sub-questions and aim |
+| Claude (Anthropic) | Whole report | Source search and summaries, including theory; outline; draft research question, sub-questions and aim |
 | Claude (Anthropic) | Chapters 3 to 5, Appendix C | Selection of data, table layouts and growth calculations |
 | Claude (Anthropic) | Reference list | Draft of the entries |
